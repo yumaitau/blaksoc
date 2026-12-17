@@ -3,7 +3,7 @@
 # (BullMQ jobs + migrations). Both run as non-root on a minimal Node base.
 
 # Base pinned by digest for reproducible builds; Dependabot (docker ecosystem) bumps it.
-FROM node:26.15.0-alpine AS base
+FROM node:26.15.1-alpine AS base
 
 FROM base AS deps
 WORKDIR /app
